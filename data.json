@@ -1,0 +1,91 @@
+{
+  "college_name": "KLE Society's BCA College, Belagavi",
+  "about": "KLE BCA College, Belagavi is a premier institute under the KLE Society, offering the Bachelor of Computer Applications (BCA) programme with strong emphasis on practical computer education, industry exposure, and placement support.",
+  "courses_offered": [
+    {
+      "course_name": "Bachelor of Computer Applications (BCA)",
+      "duration": "3 Years (6 Semesters)",
+      "affiliation": "Rani Channamma University, Belagavi",
+      "seats": "60",
+      "eligibility": "Candidate must have passed 10+2 (PUC) or equivalent examination from a recognized board with English as one of the subjects. Minimum 45% aggregate marks (40% for reserved category as per government norms).",
+      "subjects_focus": [
+        "Programming Languages",
+        "Data Structures",
+        "Database Management",
+        "Web Development",
+        "Computer Networks",
+        "Software Engineering",
+        "Mobile App Development",
+        "Cloud Computing",
+        "AI & Machine Learning basics"
+      ]
+    }
+  ],
+  "admission_process": [
+    "Fill the online/offline application form available on the college website or admission office.",
+    "Submit required documents along with the filled application form.",
+    "Shortlisted candidates may be called for a merit-based counselling session.",
+    "Pay the admission fee to confirm the seat.",
+    "Attend orientation/induction programme before commencement of classes."
+  ],
+  "documents_required": [
+    "10th Marks Card",
+    "12th/PUC Marks Card",
+    "Transfer Certificate (TC)",
+    "Migration Certificate (if applicable)",
+    "Caste Certificate (if applicable)",
+    "Income Certificate (if applicable)",
+    "Aadhar Card copy",
+    "Recent Passport size photographs",
+    "Study Certificate"
+  ],
+  "fees_structure": {
+    "note": "Fee structure is subject to change as per KLE Society norms. Please contact the admission office for the latest fee details.",
+    "tuition_fee_per_year_approx": "Contact admission office for exact amount",
+    "other_charges": "Library, Laboratory, Sports, and Development fees applicable as per college norms"
+  },
+  "important_dates": {
+    "application_start": "Usually starts in May",
+    "application_end": "Usually ends in July/August (varies every year)",
+    "classes_commence": "Generally in August",
+    "note": "Please confirm exact dates with the admission office as they vary year to year."
+  },
+  "facilities": [
+    "Well-equipped Computer Labs with high-speed internet",
+    "Digital Library with e-resources",
+    "Experienced and qualified faculty",
+    "Industry-oriented workshops and seminars",
+    "Placement and Training Cell",
+    "Sports and extracurricular activities",
+    "Wi-Fi enabled campus"
+  ],
+  "placements": "The college has an active Placement Cell that facilitates internships and job opportunities with reputed IT and software companies. Regular training sessions, mock interviews, and aptitude classes are conducted to prepare students for placements.",
+  "contact_info": {
+    "address": "KLE Society's BCA College, Belagavi, Karnataka, India",
+    "phone": "Contact college office",
+    "email": "Refer official KLE Society website for updated email",
+    "website": "https://www.kless.edu"
+  },
+  "faqs": [
+    {
+      "question": "What is the eligibility for BCA admission?",
+      "answer": "Candidates must have passed 10+2/PUC with English as a subject and minimum 45% aggregate marks (40% for reserved categories)."
+    },
+    {
+      "question": "Is there an entrance exam for BCA admission?",
+      "answer": "Admission is generally merit-based on 10+2 marks; there is no separate entrance exam, but this should be confirmed with the admission office as policies can vary."
+    },
+    {
+      "question": "Does the college provide hostel facility?",
+      "answer": "Please contact the admission office directly for hostel and accommodation details."
+    },
+    {
+      "question": "What is the medium of instruction?",
+      "answer": "The medium of instruction is English."
+    },
+    {
+      "question": "Are scholarships available?",
+      "answer": "Government and management scholarships may be available for eligible students. Contact the admission office for details."
+    }
+  ]
+}
